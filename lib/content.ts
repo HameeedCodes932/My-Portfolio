@@ -352,8 +352,21 @@ export const workshops = {
 };
 
 export const experience = {
-  note: "Independent development work — not conventional corporate employment.",
+  note: "Digital marketing, independent development, and community leadership.",
   roles: [
+    {
+      period: "21 November 2026 — Present",
+      role: "Marketing Executive",
+      org: "Triply",
+      highlights: [
+        "Plan and execute digital marketing strategies to promote the Triply app and local guide services.",
+        "Manage Instagram, Facebook, TikTok, YouTube, and X.",
+        "Create marketing campaigns, promotional videos, reels, and carousel designs.",
+        "Research and reach out to influencers for collaborations.",
+        "Engage with the community and support audience growth.",
+        "Monitor social media analytics and campaign performance.",
+      ],
+    },
     {
       period: "2024 — Present",
       role: "Independent AI / Software Developer",

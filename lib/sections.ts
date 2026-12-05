@@ -7,6 +7,7 @@ export type SectionId =
   | "certifications"
   | "workshops"
   | "experience"
+  | "marketing"
   | "github"
   | "journey"
   | "contact";
@@ -81,22 +82,29 @@ export const SECTIONS: Section[] = [
     short: "Experience & leadership",
   },
   {
-    id: "github",
+    id: "marketing",
     index: "09",
+    label: "Selected Works",
+    href: "/marketing",
+    short: "Marketing portfolio",
+  },
+  {
+    id: "github",
+    index: "10",
     label: "GitHub",
     href: "/github",
     short: "Activity & repositories",
   },
   {
     id: "journey",
-    index: "10",
+    index: "11",
     label: "Journey",
     href: "/journey",
     short: "The story so far",
   },
   {
     id: "contact",
-    index: "11",
+    index: "12",
     label: "Contact",
     href: "/contact",
     short: "Open channels",
